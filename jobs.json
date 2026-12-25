@@ -1,5 +1,270 @@
 {
-  "updated_at": null,
-  "source": "Waiting for first scheduled run",
-  "jobs": []
+  "updated_at": "2026-12-25T10:37:40.791889+00:00",
+  "source": "Public RSS job discovery; employer verification required",
+  "jobs": [
+    {
+      "role": "Xsolla - Program Manager, Shop Builder - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0taFFKTjlsODRqVm9WTUR0eDhrR2tKeXdIZ0NuTDZzaGYtanI5NGNxSzZfRFZmMG16VE1XcmtMNUpjUjBFXzI2dVdROVRJek5WSk9ueHo1QWUweFNFR3FwNnJMYjlsOFpDZU9hUlRHMUF2YXFmeVlsVXN5bw?oc=5",
+      "status": "New",
+      "posted": "2026-12-25",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Houzz - Customer Success Manager - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TX0Z3bGhYWDlaNVF0ZjFkelcwNjg2OFRjZTBTOHk1OU9scVI0SU1sVVo0d2R0THdpVHl4V3lqMHJEZW1HMnNkYWU5cGZJb3VHdV9vQjVnSVRJZlpyN2RPNU5yUlhrNHRUT1lIenhyaEJSeUpSb1AtNE5n?oc=5",
+      "status": "New",
+      "posted": "2026-12-22",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Jobgether - Customer Success Manager — Agent Partners - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3TmhjVGlOTGhPREtudlZJMzNpNkhlVEY2RV9XOHhJckU3a05fQUtOVGcxaVFBV2hvTEZtRzQtRzRETmJYaUJlRkJHbGxWSGRGTHJ1QnY3QlR5V0MwRmRUdi0weUxfMzlEVUFkUXc3SEJDNFg2VDlz?oc=5",
+      "status": "New",
+      "posted": "2026-12-21",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Jobgether - Senior Technical Program Manager - Data Center Cybersecurity & Commissioning - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCWjFlU2dENHA0QWF3a0o4MlBybGhCRl9KTC00amtmUlJmVDd5cXNJQ2lxc3JsaUJHN1JnOXN3QWxRVFF1dm1VcDhTcHRvU1ktS1c3VXZXZkw2akppbVQtblhpaURQZ1NKQWVvdU12VkR0ZE4xbm00?oc=5",
+      "status": "New",
+      "posted": "2026-12-21",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Jobgether - Customer Success Solution Engineer - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZU05aQk11bWdnNnlFX2RpaFdmaWl0MGpwTDQ2clZGS1FrYVdyWlNtRl9ZS2habFlyVFViYXk1RVFrdXV4M0MxSzAzbm5XQ3NkaFR3cHFMdTBubHRzY1gwNXZGU3FRekh0ZGZDa29scXBabjdvckhv?oc=5",
+      "status": "New",
+      "posted": "2026-12-21",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Cprime - Customer Success Manager – Learning - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBycXZFVjlHQjdrTl80bEJIckZ0STNVTkV4V0I5NUhLSEFFN2s5Vi13NEx2Sm9ZdXJxcWpleDRVeHZ1S3Q2ek1NYU1IUUVMQnVfb05lTkVWcWpoc1lnYTJSUUdRaHU5T2lwQkxLeE9tdlA3bjQ?oc=5",
+      "status": "New",
+      "posted": "2026-12-19",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Africa-Wide Recruitment: Africa Health Access Consortium (AHAC) is Hiring a Program Manager and Program Coordinator - Global South Opportunities",
+      "company": "Global South Opportunities",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xTDZyd0wtWEhKVWhENFl6ZS1HeTNzTXdWQ0hLeDRqYm9jMnNFOFgtY0huc2FPNHBZRnhnbmFYUEVFaHhkNzNPelRQTGZIVmNGdlpWWDBYb1RqOWhTS1RXT2hpbnRsQ2hG?oc=5",
+      "status": "New",
+      "posted": "2026-12-19",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Jobgether - Sr. Manager, Customer Success - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRkRtcFNYSVRBV2pOUnpoWWUtaEFjdDN3NGpFc3BkR3JkcDVDeURoVzlobFdUOGZIQlNBc3BvUWU2aHdzd1FxeHN6ZmlMamZ2WTNER04wdjY5M3hZZ1BWSy1iRWRjSXZQZEVBemp2S19uNmY1b1Rv?oc=5",
+      "status": "New",
+      "posted": "2026-12-18",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Zoox - Security Program Manager - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLZmZXYWJiUDB1Z0pIMzc3aGswdWllX1AwekFRUndQY2NSbXlvNjl5b3pDeVlmRF9VUHFJbnRFNVgyR2x5UU1CcnhNVjJOZGp0amFvalAwQTJyVVZRaDhVMTNZcFJMNDVfYjEyUldDNmlRZGZJcHlnYw?oc=5",
+      "status": "New",
+      "posted": "2026-12-17",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Zoox - Senior/Staff Software-Hardware Integration Technical Program Manager - Autonomy - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0NmxiN2dCejdfdGlqYmdPMFpBNHJUMllKWEdUc0RkTXlsZzZvWk51NFA3M0pSNmVCclVFRUxXaVpvMklHaDBQMjA1c0JXRVZuX2NSZ052YW1OVzZvbS1rN2lmeHEtOW9nZl9rUmZzOWV2X3pkTjVQYw?oc=5",
+      "status": "New",
+      "posted": "2026-12-15",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Jobgether - Customer Success Specialist - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pbGluck5oT1psOHRWRDBSLWxqUGNJV2RmaFowUnh5WGYxWW1iN3E5Vl9ZZUlUNVlkcHpXQkdLTWUzWG1KS2gyYl92a0h6OUxtazlnQWVNSU9RQW5NRTl2UDR0NGhka250cGlUa3VfR0RpMVRXUDdj?oc=5",
+      "status": "New",
+      "posted": "2026-12-15",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Lightcast - Customer Success Associate - 1119 - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOW80M1FLRm44VVVTOHZrc2tzMzdhc3EwNzltMVZFb3p3ZjVzN0haYnBscFM3REtfWDhpT3E3cEo1ZGdSUnV1MUE4YnVBM2JvTHJuZzdtWTNuQ1ZHaWd6V0pidWJOblNDa0xrdjM3NjB5V0o3NXF1cGs0a2thNmJSTA?oc=5",
+      "status": "New",
+      "posted": "2026-12-12",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Aera Technology - Customer Success, Senior Manager - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12eFdDdHBLY0xBSGl4V3lHRTNvWkFHUDhnVTVvdkRhay1xX0FORjdqcHVPRnQ4anVTZmJJMWpmRnVISDJzWlJ3MHhqbVFSdDJ0cW5qNXFkb3JJYWtxX3pfbDlhMEROWi1kZ2JMSFhuVS1hNjZ4UmFudlN0d2I1dw?oc=5",
+      "status": "New",
+      "posted": "2026-12-11",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Lemnis - Program Manager, Research and Ethical AI - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44czEycVdPRFdXQ2pJRnItQWt2N3Y5Y0pvT05oVEJaVVFuZ3FOVXhpd25uZEVIUVVQenRCOFRISHk1amowTVg4QmJUNVN2SEpNNS1BUTJfRXlqal9Oa0RwSEhHSGFhRDIxc2xFeTc4bERZWWNpc2d4SG45WQ?oc=5",
+      "status": "New",
+      "posted": "2026-12-11",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "WorkWave - Customer Success Specialist - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VemwzNS1TeEJURTZHZTBRYlBQWjlzUVZnMklFYThVWFBvU3huRHNzWXFJalJ1dWNEM0dSQmVhdHRkVkVMTWoybnhVb0doNmJ4dnNRRzQzZ2ZNM3RGZVMyLTlua2V6OVlxenpNekZjLWZ4RU9pLTRHYlRfZWJIdw?oc=5",
+      "status": "New",
+      "posted": "2026-12-10",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Welo Global - Customer Success Manager - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGFqQ1BwYUZLOWwyVE1vbnNneUZtRVIxMjNkSFJKc3ZIM19RTmdHNnRpWEVXT0hQQk1jeVNpbGE5d0lxZmNsMzAxTFNrX25pNkwtX3U1dmxVRXFtNHFaZ3ppTlBQWjFYdmpiUFhqbzY3eGJjdkhSOTJjWlRVNG1NSA?oc=5",
+      "status": "New",
+      "posted": "2026-12-08",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Welo Global - Customer Success Manager - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rX3hGSGlSSGlfM0xkOTFidlZuR2ZhdjZrTC0ycVB4X3RsNXRkQ0pTRUVpUkRfZV9UN2J3WUhkakl3Qy1HZWY4bXYzTTg2ZVkwUVBONnM3ZDdQSGtMWlpST2hzS25yNkdRRldONzVkY3hNMEZSd2xNQQ?oc=5",
+      "status": "New",
+      "posted": "2026-12-07",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Customer Success Ops and 5 Core Pillars (2026) - Shopify",
+      "company": "Shopify",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UTVRXMkJHd2F2em5TWVNHYkFZT2FHRlc2SW1JWnVOcmFPcWY2dmg2TDBCV2NWZXVPUkcyUVg4MVdZNFBYTjJYQldJRGItRkZZZUNiVVZ5dDFjY3NiV3pqWHRFU0dLZEU?oc=5",
+      "status": "New",
+      "posted": "2026-12-05",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Loadsmart - Customer Success Manager (Remote - Brazil) - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 78,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IU2lKczFCNlR0SEMyeVhiRXJBdkpzVHZaSnRYODBQb181aFpRcUJKMndqNkc3SzlnaGhTTWhkTGVZN1lwcklEU3haUVRqcUFEQTVjMUl5QkdTUFk0aE9JLW15M2lQVWlZQmtPVzRweGFtcW1FUHFJMnNOZjA3VEk?oc=5",
+      "status": "New",
+      "posted": "2026-12-02",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Canary Technologies Corp - Hardware Program Manager - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDhKV045VFlOalpRTnZQcjNCbGhlTUpnbGhmUjgzelRKQXN2eVlkWWI4NDVjMnItMS1Qcm95OFVnWXljNzFtS1ljbzFHT1VrUmlPRTNldnd4X25tTkQ4Y0lUSjh6R1ZEc09YM1lXMVNnOXBVNjJnOGRmQ3RjUkRPU2IxYXhXcDZwLWZZ?oc=5",
+      "status": "New",
+      "posted": "2026-12-02",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Dozee - Associate- Customer Success - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBacEN4WDRyV3o0bEFucjRrRDRkVDN3U00xUWlBcGtEeldKYV9Qc3RyLW81cklpSmNISWo1SkJ6blB0TVYweS02S1VGUC11SkJISU9fWmdvOVV0b2gzUzQ5Z1JHOEVrekNvMnc4QUFaeEoyZw?oc=5",
+      "status": "New",
+      "posted": "2026-12-02",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Meesho - Assistant Program Manager – Fulfilment & Experience (Strategic Initiatives) ( Kirana Club) - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1BhOEs0eDBaYi1HT1dhU3lGYjBlUWYxQnNBd0p4S1VBTUhtdjNsRjN2aVhWRk45TmdUVmFKMGFrU0FhQ1B3dUdwTkM0TENIZVRmUEc2b2h1UkVIdTl3cV9jV0N4YldEelFYWU1IOWhNa2NOSHFiNVBBYmlrWTNITmtkOGJhRG9nMnBBVXNUWUNEU0RMZjFBb1VQQ3R3SU4zWkJoTml3?oc=5",
+      "status": "New",
+      "posted": "2026-11-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Meesho - Assistant Program Manager - Growth (Kirana Club) - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UTVd1Qzc0N3ZKMkkzMHZ4cHdHQVFCQUpjdlZfU25ZWHFyWmMyMnM2cUk4eE5iRnoxQVBoNk1nVDJWTWZJVjA1em1uRlRsZmQwVDlRaE55Z1JlczhESGZ5NTNYXzZFb0tFWFZIUVc0MVQ1REE?oc=5",
+      "status": "New",
+      "posted": "2026-11-27",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "HHAeXchange - Customer Success Associate - Lever",
+      "company": "Lever",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWRUT2l6bUFyN1pzUWpaOU9NT2U0ZXpvZ2lZbTBOVlE5a0stSWJOOHpzWm1yeHJfOHFTZWpJWG9WcTlEM25ZWEhYTEpVc2JsZmloZW03Um81dlg1d0ZkdWJGX0RRbVpwbnE3ODBLMDVoekNEZGlwLTNlMFh1a1k4SGJB?oc=5",
+      "status": "New",
+      "posted": "2026-11-25",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    }
+  ]
 }
