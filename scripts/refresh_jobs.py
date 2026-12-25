@@ -17,7 +17,7 @@ TERMS = ("customer success","customer experience","program manager","program ope
          "customer operations","delivery manager","customer success operations")
 NEGATIVE = ("internship","intern -","field sales","telecaller","commission only","remote - brazil","remote - usa","remote - united states")
 def clean(s):
-    return re.sub(r"\s+," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
+    return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
 def score(title, desc):
     t=(title+" "+desc).lower()
     value=35
