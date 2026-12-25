@@ -15,7 +15,7 @@ QUERIES = [
 TERMS = ("customer success","customer experience","program manager","program operations",
          "business operations","ai operations","implementation manager",
          "customer operations","delivery manager","customer success operations")
-NEGATIVE = ("internship","intern -","field sales","telecaller","commission only")
+NEGATIVE = ("internship","intern -","field sales","telecaller","commission only","remote - brazil","remote - usa","remote - united states")
 def clean(s):
     return re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
 def score(title, desc):
@@ -40,6 +40,8 @@ for query in QUERIES:
         root=ET.fromstring(urllib.request.urlopen(request,timeout=25).read())
         for node in root.findall(".//item"):
             title=clean(node.findtext("title"))
+            if title.rsplit(" - ",1)[-1].lower() in ("lever","greenhouse","global south opportunities","shopify"):
+                title=title.rsplit(" - ",1)[0]
             link=(node.findtext("link") or "").strip()
             description=clean(node.findtext("description"))
             if not title or not link: continue
@@ -53,9 +55,11 @@ for query in QUERIES:
                 posted=dt.date().isoformat()
             except Exception:
                 posted=""
-            company=title.rsplit(" - ",1)[-1] if " - " in title else "See employer listing"
+            parts=title.split(" - ",1)
+            company=parts[0] if len(parts)>1 else "See employer listing"
+            role=parts[1] if len(parts)>1 else title
             found[link]={
-                "role":title,"company":company,
+                "role":role,"company":company,
                 "location":"India / Gurugram / Delhi NCR / Remote (verify)",
                 "score":score(title,description),"url":link,"status":"New",
                 "posted":posted,
