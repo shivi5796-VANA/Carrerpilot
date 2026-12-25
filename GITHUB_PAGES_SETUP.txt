@@ -1,0 +1,46 @@
+CAREERPILOT — FREE ANDROID HOME-SCREEN SETUP
+
+This package is a static web app. GitHub Pages can host it free over HTTPS.
+You need a free GitHub account for the one-time publishing step. No API key,
+paid hosting, or paid automation service is required.
+
+ONE-TIME PUBLISHING
+1. Open https://github.com in Chrome and sign in (or create a free account).
+2. Create a new repository named: careerpilot
+3. Set visibility to Public. Do not upload your resume, personal documents,
+   passwords, or private notes to this repository.
+4. Choose Add file > Upload files.
+5. Extract this ZIP on your device or computer, then upload these four files
+   from the CareerPilot_Mobile folder into the repository root:
+      index.html
+      manifest.webmanifest
+      sw.js
+      README.txt
+   You may also upload this setup guide if you want, but it is not required.
+6. Commit the files to the main branch.
+7. In the repository, open Settings > Pages.
+8. Under Build and deployment, choose Deploy from a branch.
+9. Select Branch: main and Folder: /(root), then Save.
+10. Wait for GitHub Pages to publish. The address will look like:
+    https://YOUR-GITHUB-USERNAME.github.io/careerpilot/
+11. Open that address in Chrome on your Android phone.
+12. In Chrome, tap the three-dot menu > Add to Home screen (or Install app).
+
+DAILY UPDATE
+1. Open your Daily CareerPilot Search result in ChatGPT.
+2. Find the CAREERPILOT_IMPORT block at the end of the report.
+3. Copy the JSON object, including { and }.
+4. Open CareerPilot from your phone home screen.
+5. Tap Paste daily results, paste the JSON, then tap Update dashboard.
+
+IMPORTANT LIMITATIONS
+- The daily search runs in ChatGPT and reports roles in ChatGPT. It does not
+  silently write into the app or a Google Sheet.
+- The paste step is the current no-cost handoff. It avoids APIs and external
+  automation services, but it is not fully automatic.
+- The dashboard stores its tracker in this browser on this device. Browser
+  data may be lost if site data is cleared. Use Export backup periodically.
+- Do not put personal contact details, resume files, passwords, or application
+  notes into the public GitHub repository.
+- Job listings and availability can change; verify the employer's live posting
+  before applying.

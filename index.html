@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14233b">
+<meta name="description" content="Your personal job search dashboard">
+<link rel="manifest" href="manifest.webmanifest">
+<title>CareerPilot</title>
+<style>
+:root{--navy:#14233b;--blue:#3568a8;--ink:#182333;--muted:#718096;--line:#e6ebf2;--bg:#f4f6fa;--white:#fff;--green:#16835d;--amber:#a96b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(135deg,#14233b,#203e66);color:#fff;padding:24px 18px 22px;border-radius:0 0 24px 24px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:18px;font-weight:750;letter-spacing:.2px}.pill{font-size:11px;border:1px solid #ffffff55;padding:5px 9px;border-radius:99px;color:#dce9f8}
+h1{font-size:25px;line-height:1.15;margin:23px 0 5px}header p{color:#c6d4e6;margin:0;font-size:13px}
+main{max-width:760px;margin:auto;padding:16px 14px 100px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:-2px}
+.stat,.panel,.job{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px}
+.stat strong{display:block;font-size:25px;color:var(--navy)}.stat span{font-size:12px;color:var(--muted)}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:23px 2px 10px}
+h2{font-size:16px;margin:0}.sub{font-size:12px;color:var(--muted)}
+button,.btn{border:0;border-radius:10px;background:var(--navy);color:#fff;padding:10px 13px;font-weight:650;font-size:13px;cursor:pointer}
+button.secondary{background:#edf2f8;color:var(--navy)}button.ghost{background:transparent;color:var(--blue);padding:7px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:#fff;color:var(--ink);font:inherit;font-size:14px}
+.search{flex:1;min-width:180px}.filter{width:auto;min-width:135px}
+.job{margin:9px 0}.jobtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.job h3{font-size:15px;margin:0 0 3px}.company{font-size:13px;color:var(--muted)}
+.score{font-size:12px;font-weight:750;color:var(--green);background:#e9f6f0;border-radius:99px;padding:5px 8px;white-space:nowrap}
+.meta{font-size:12px;color:var(--muted);margin:9px 0}.jobactions{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.jobactions a{font-size:12px;color:var(--blue);font-weight:650;text-decoration:none;padding:8px 4px}
+.tag{font-size:11px;background:#f0f3f7;color:#536174;padding:4px 7px;border-radius:7px}
+.empty{text-align:center;padding:25px 12px;color:var(--muted);font-size:13px}
+.panel{margin-top:14px}.panel p{font-size:13px;color:var(--muted);margin:6px 0 0}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px 8px calc(10px + env(safe-area-inset-bottom));z-index:5}
+.bottom button{background:transparent;color:#637087;padding:8px;font-size:12px}.bottom button.active{color:var(--blue);background:#edf3fb}
+dialog{border:0;border-radius:18px;padding:0;width:min(92vw,520px);box-shadow:0 20px 70px #12213b44}dialog::backdrop{background:#0d1729aa}.modal{padding:18px}.modal h2{margin-bottom:14px}.field{margin:10px 0}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}.row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.modalfoot{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
+small.note{display:block;color:var(--muted);font-size:11px;margin-top:12px}
+@media(min-width:620px){.stats{grid-template-columns:repeat(4,1fr)}header{padding-left:max(22px,calc((100vw - 720px)/2));padding-right:max(22px,calc((100vw - 720px)/2))}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand">✦ CareerPilot</div><span class="pill">PERSONAL JOB DASHBOARD</span></div>
+ <h1>Your next career move.</h1>
+ <p>Relevant roles. Clear priorities. One place to track progress.</p>
+</header>
+<main>
+ <div class="stats">
+  <div class="stat"><strong id="total">0</strong><span>Jobs tracked</span></div>
+  <div class="stat"><strong id="strong">0</strong><span>Strong matches · 80+</span></div>
+  <div class="stat"><strong id="ready">0</strong><span>Ready to review</span></div>
+  <div class="stat"><strong id="interviews">0</strong><span>Interviews</span></div>
+ </div>
+ <div class="section-head"><div><h2 id="listTitle">Your opportunities</h2><div class="sub" id="lastUpdated">No job data imported yet</div></div><button onclick="openAdd()">＋ Add job</button></div>
+ <div class="toolbar">
+  <input id="search" class="search" placeholder="Search role or company" oninput="render()">
+  <select id="statusFilter" class="filter" onchange="render()"><option value="">All statuses</option><option>New</option><option>Shortlisted</option><option>Preparing</option><option>Ready to review</option><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option><option>Closed</option></select>
+ </div>
+ <div id="jobs"></div>
+ <div class="panel">
+  <h2>Daily workflow</h2>
+  <p>Your daily ChatGPT job report includes a CAREERPILOT_IMPORT data block. Copy that JSON, tap Paste daily results, and update the dashboard. You can also import a JSON file. This version stores data on this device.</p>
+  <div class="toolbar" style="margin-top:12px">
+   <button class="secondary" onclick="document.getElementById('importFile').click()">Import job data</button>
+   <button class="secondary" onclick="document.getElementById('pasteDialog').showModal()">Paste daily results</button>
+   <button class="secondary" onclick="exportData()">Export backup</button>
+   <input id="importFile" type="file" accept=".json,.csv,application/json,text/csv" hidden onchange="importFile(event)">
+  </div>
+  <small class="note">Privacy: jobs and notes stay in this browser unless you export or share them. Do not store passwords or sensitive personal data here.</small>
+ </div>
+</main>
+<nav class="bottom"><button class="active" onclick="setView('all',this)">⌂<br>Overview</button><button onclick="setView('Shortlisted',this)">☆<br>Shortlist</button><button onclick="setView('Applied',this)">✓<br>Applications</button><button onclick="document.getElementById('help').showModal()">ⓘ<br>How to use</button></nav>
+<dialog id="addDialog"><form class="modal" id="jobForm" method="dialog" onsubmit="saveJob(event)">
+ <h2>Add an opportunity</h2>
+ <div class="field"><label>Role title *</label><input id="role" required placeholder="e.g. Program Operations Manager"></div>
+ <div class="field"><label>Company *</label><input id="company" required placeholder="Company name"></div>
+ <div class="row"><div class="field"><label>Location / work mode</label><input id="location" placeholder="Gurugram / Remote"></div><div class="field"><label>Match score (0–100)</label><input id="scoreInput" type="number" min="0" max="100" placeholder="e.g. 85"></div></div>
+ <div class="field"><label>Job posting URL</label><input id="url" type="url" placeholder="https://..."></div>
+ <div class="row"><div class="field"><label>Status</label><select id="status"><option>New</option><option>Shortlisted</option><option>Preparing</option><option>Ready to review</option><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option><option>Closed</option></select></div><div class="field"><label>Posted date</label><input id="posted" type="date"></div></div>
+ <div class="field"><label>Notes / gaps</label><textarea id="notes" rows="2" placeholder="Why it fits, gaps to address..."></textarea></div>
+ <div class="modalfoot"><button type="button" class="secondary" onclick="document.getElementById('addDialog').close()">Cancel</button><button type="submit">Save job</button></div>
+ </form></dialog>
+<dialog id="pasteDialog"><div class="modal">
+ <h2>Paste daily CareerPilot results</h2>
+ <p class="sub">Copy the CAREERPILOT_IMPORT JSON block from your daily ChatGPT job report and paste it below.</p>
+ <div class="field"><label>Job data (JSON)</label><textarea id="pasteJson" rows="9" placeholder='{"jobs":[{"role":"...","company":"...","location":"...","score":85,"url":"https://...","status":"New","posted":"YYYY-MM-DD","notes":"..."}]}'></textarea></div>
+ <div class="modalfoot"><button class="secondary" onclick="document.getElementById('pasteDialog').close()">Cancel</button><button onclick="importPasted()">Update dashboard</button></div>
+ </div></dialog>
+<dialog id="help"><div class="modal"><h2>Keeping CareerPilot updated</h2><p class="sub">This is the first mobile dashboard build. It can save, filter, edit and export your job pipeline on this phone.</p><p class="sub">The dashboard is not directly connected to ChatGPT. Your daily report now includes a ready-to-paste JSON block, so updating it takes one copy-and-paste step. Your job tracker remains stored in this browser on this device.</p><div class="modalfoot"><button onclick="document.getElementById('help').close()">Got it</button></div></div></dialog>
+<script>
+const KEY='careerpilot_jobs_v1';let jobs=JSON.parse(localStorage.getItem(KEY)||'[]');let view='all';
+function persist(){localStorage.setItem(KEY,JSON.stringify(jobs));render()}
+function openAdd(){document.getElementById('jobForm').reset();document.getElementById('addDialog').showModal()}
+function saveJob(e){e.preventDefault();jobs.unshift({id:Date.now(),role:role.value.trim(),company:company.value.trim(),location:location.value.trim(),score:Number(scoreInput.value||0),url:url.value.trim(),status:status.value,posted:posted.value,notes:notes.value,added:new Date().toISOString()});document.getElementById('addDialog').close();persist()}
+function setView(v,b){view=v;document.querySelectorAll('.bottom button').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+ document.getElementById('total').textContent=jobs.length;
+ document.getElementById('strong').textContent=jobs.filter(j=>Number(j.score)>=80).length;
+ document.getElementById('ready').textContent=jobs.filter(j=>['Preparing','Ready to review'].includes(j.status)).length;
+ document.getElementById('interviews').textContent=jobs.filter(j=>j.status==='Interview').length;
+ document.getElementById('lastUpdated').textContent=jobs.length?'Last changed on this device: '+new Date().toLocaleDateString('en-IN'):'No job data imported yet';
+ const q=document.getElementById('search').value.toLowerCase(),sf=document.getElementById('statusFilter').value;
+ let list=jobs.filter(j=>(view==='all'||j.status===view)&&(!sf||j.status===sf)&&(`${j.role} ${j.company} ${j.location}`.toLowerCase().includes(q)));
+ document.getElementById('jobs').innerHTML=list.length?list.map(j=>`<article class="job"><div class="jobtop"><div><h3>${esc(j.role)}</h3><div class="company">${esc(j.company)} · ${esc(j.location||'Location not specified')}</div></div><span class="score">${Number(j.score)||0}% match</span></div><div class="meta"><span class="tag">${esc(j.status)}</span> ${j.posted?'· Posted '+esc(j.posted):''}</div>${j.notes?`<div class="meta">${esc(j.notes)}</div>`:''}<div class="jobactions">${j.url?`<a href="${esc(j.url)}" target="_blank" rel="noopener">Open job ↗</a>`:''}<button class="secondary" onclick="cycleStatus(${j.id})">Update status</button><button class="ghost" onclick="removeJob(${j.id})">Remove</button></div></article>`).join(''):'<div class="empty">No opportunities here yet.<br>Import job data or add a role to get started.</div>';
+}
+function cycleStatus(id){const steps=['New','Shortlisted','Preparing','Ready to review','Applied','Interview','Offer','Rejected','Closed'];let j=jobs.find(x=>x.id===id);j.status=steps[(steps.indexOf(j.status)+1)%steps.length];persist()}
+function removeJob(id){if(confirm('Remove this opportunity from your tracker?')){jobs=jobs.filter(j=>j.id!==id);persist()}}
+function importPasted(){try{const obj=JSON.parse(document.getElementById('pasteJson').value.trim());const parsed=Array.isArray(obj)?obj:(obj.jobs||obj.results||[]);if(!Array.isArray(parsed))throw Error('No jobs array');const normal=parsed.filter(x=>x.role||x.title).map((x,i)=>({id:x.id||Date.now()+i,role:x.role||x.title,company:x.company||'',location:x.location||'',score:Number(x.score||x.match_score||0),url:x.url||x.apply_url||'',status:x.status||'New',posted:x.posted||x.posted_at||'',notes:x.notes||x.reason||''}));jobs=[...normal,...jobs.filter(old=>!normal.some(n=>n.url&&n.url===old.url))];persist();document.getElementById('pasteDialog').close();document.getElementById('pasteJson').value='';alert('Dashboard updated with '+normal.length+' opportunities.')}catch(e){alert('Could not read this JSON. Copy only the JSON object from CAREERPILOT_IMPORT, including the opening and closing braces.')}}
+function exportData(){const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),jobs},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='careerpilot-jobs.json';a.click();URL.revokeObjectURL(a.href)}
+function importFile(e){const f=e.target.files[0];if(!f)return;const reader=new FileReader();reader.onload=()=>{try{let raw=String(reader.result);let parsed;if(f.name.endsWith('.csv')){const lines=raw.split(/\r?\n/).filter(Boolean),heads=lines.shift().split(',').map(x=>x.trim().toLowerCase());parsed=lines.map((line,i)=>{let vals=line.split(',');let o={};heads.forEach((h,k)=>o[h]=vals[k]||'');return {id:Date.now()+i,role:o.role||o.title||'',company:o.company||'',location:o.location||'',score:Number(o.score||o['match score']||0),url:o.url||o.link||'',status:o.status||'New',posted:o.posted||'',notes:o.notes||''}})}else{let obj=JSON.parse(raw);parsed=Array.isArray(obj)?obj:(obj.jobs||obj.results||[])}if(!Array.isArray(parsed))throw Error('No jobs array found');let normal=parsed.filter(x=>x.role||x.title).map((x,i)=>({id:x.id||Date.now()+i,role:x.role||x.title,company:x.company||'',location:x.location||'',score:Number(x.score||x.match_score||0),url:x.url||x.apply_url||'',status:x.status||'New',posted:x.posted||x.posted_at||'',notes:x.notes||x.reason||''}));jobs=[...normal,...jobs];persist();alert(`Imported ${normal.length} opportunities.`)}catch(err){alert('Could not import this file. Please use CareerPilot JSON or a CSV with role, company, location, score, url and status columns.')}};reader.readAsText(f);e.target.value=''}
+if('serviceWorker'in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+render();
+</script>
+</body></html>
