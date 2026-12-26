@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:40:42.641455+00:00",
+  "updated_at": "2026-12-26T03:10:35.146851+00:00",
   "source": "Public RSS job discovery; employer verification required",
   "jobs": [
     {
@@ -58,17 +58,6 @@
       "source": "Google News public job index"
     },
     {
-      "role": "Customer Success Manager – Learning",
-      "company": "Cprime",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 68,
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBycXZFVjlHQjdrTl80bEJIckZ0STNVTkV4V0I5NUhLSEFFN2s5Vi13NEx2Sm9ZdXJxcWpleDRVeHZ1S3Q2ek1NYU1IUUVMQnVfb05lTkVWcWpoc1lnYTJSUUdRaHU5T2lwQkxLeE9tdlA3bjQ?oc=5",
-      "status": "New",
-      "posted": "2026-12-19",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
       "role": "Africa-Wide Recruitment: Africa Health Access Consortium (AHAC) is Hiring a Program Manager and Program Coordinator",
       "company": "See employer listing",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -87,6 +76,17 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRkRtcFNYSVRBV2pOUnpoWWUtaEFjdDN3NGpFc3BkR3JkcDVDeURoVzlobFdUOGZIQlNBc3BvUWU2aHdzd1FxeHN6ZmlMamZ2WTNER04wdjY5M3hZZ1BWSy1iRWRjSXZQZEVBemp2S19uNmY1b1Rv?oc=5",
       "status": "New",
       "posted": "2026-12-18",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Customer Success Manager, APAC",
+      "company": "Jobgether",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZblJtZ2ZzYnF6TG5sMTVjaG9wNWQtLUlGYTVhT2FLejg5Ump1RWRnbnM3MzdnRUd4Qng5WE5ndjdtaHZaWFNibkx0RTQzdVdNdElnTmszVXQ4aXIyM2szLWppSTJXVlJHUUg0NEszR3h0emZMM0Nn?oc=5",
+      "status": "New",
+      "posted": "2026-12-17",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
@@ -168,6 +168,17 @@
       "source": "Google News public job index"
     },
     {
+      "role": "Customer Success Partner I",
+      "company": "Protolabs",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BMVFtTUNXOTZCWFl4dUlSMHR6QmJDM2VqQUpSYWwzX3RUYzFRNGNoUmo1ajN5YVlBRk82bG9mbkphUHgwbnlkRWVKUS1jbkJMdFd3OFdKVFhxRVMyYngyazVTaG9BRmQ1SWp1QjN5MTFVX2lvX1g4TjUwc3RLODg?oc=5",
+      "status": "New",
+      "posted": "2026-12-10",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
       "role": "Customer Success Manager",
       "company": "Welo Global",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -194,9 +205,31 @@
       "company": "See employer listing",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
       "score": 60,
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UTVRXMkJHd2F2em5TWVNHYkFZT2FHRlc2SW1JWnVOcmFPcWY2dmg2TDBCV2NWZXVPUkcyUVg4MVdZNFBYTjJYQldJRGItRkZZZUNiVVZ5dDFjY3NiV3pqWHRFU0dLZEU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LVWtwZUlkLVBuVnJVbldDb2QxWFNicFFsaXdpdFVMRmRfTDA1SGVlRndHS1BiNmhmamM2d2t2dFVkQ2pmdU1PWGJMQlhwaHVUd0xoS0ttTFhjY3M1UTdWMzh4M1RMbHQyNkE0?oc=5",
       "status": "New",
       "posted": "2026-12-05",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Staff Program Manager, Executive Operations & Strategy",
+      "company": "Zoox",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoQ1J0Y1NuLWEyRVllRDlKWnVKc2Z5M1VLd0x0MEtFUEhJM3ZjX09GUzc1VTdRejQtdllWaTVua0Jjd0QxYXRoZkxoaGptd2RKdjdwV1Zpb0k4ZDBxc2FjRWNvSmMzMnRWck9EbzJUNk1BVTNhUGV6WQ?oc=5",
+      "status": "New",
+      "posted": "2026-12-04",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Customer Success Manager (Remote - Mexico City)",
+      "company": "Loadsmart",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 78,
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVks3VF80bVgzSVJ2OV9JT3BKQjVqWGczODNOVXYya0gzR0RlU2cxVklXX1MtSGdNS0R4dmlSZWRJVUtzU0hKa25JNFZOV2JpZUs2ck40cWJXZmFIMC1CMUdsZlliQXFYaFBCeUtRdEVKVW9SNGdzUDQ1Y3EzU1pJT2xhV0Q3RmpGMEtCMUZ5al9zNExTWTlONWdGOFpZQ0VmWldGTWlXdlJhbHRMLTNlalJ1VkpBYmVjOTZzLUk5aUhkcmp2eG5VbTZ3MzJVU2x4SmFva0JnMF9OOER5cVdmWXU1Q2c2MjRwUlV2V3duNnlIem1XckE?oc=5",
+      "status": "New",
+      "posted": "2026-12-02",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
@@ -245,17 +278,6 @@
       "source": "Google News public job index"
     },
     {
-      "role": "FreeJobAlert.Com",
-      "company": "Nalanda University Program Manager Recruitment 2026 – Apply Online",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 67,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWFtUmtnc3ZuZ1FvdUJ5MnZCVU56ejRwa3FOc2lfaHlqQUdMcy1IekJHczhHd19qWUlNVVhMV2xMSFYyb2FNQk93X1hSbmhzOUN6TGpWcUZpM3Z6NHJxcm9PNVBMUkViR2t3RnpkaG5oR0Q5Y0ZNY2RnLV96Mmw4eHVTT0RFcU9kb0Y0dDlZMGlMTFR5NlBKSjNQak10QQ?oc=5",
-      "status": "New",
-      "posted": "2026-11-28",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
       "role": "Assistant Program Manager - Growth (Kirana Club)",
       "company": "Meesho",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -263,17 +285,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UTVd1Qzc0N3ZKMkkzMHZ4cHdHQVFCQUpjdlZfU25ZWHFyWmMyMnM2cUk4eE5iRnoxQVBoNk1nVDJWTWZJVjA1em1uRlRsZmQwVDlRaE55Z1JlczhESGZ5NTNYXzZFb0tFWFZIUVc0MVQ1REE?oc=5",
       "status": "New",
       "posted": "2026-11-27",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Customer Success Associate",
-      "company": "HHAeXchange",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 60,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWRUT2l6bUFyN1pzUWpaOU9NT2U0ZXpvZ2lZbTBOVlE5a0stSWJOOHpzWm1yeHJfOHFTZWpJWG9WcTlEM25ZWEhYTEpVc2JsZmloZW03Um81dlg1d0ZkdWJGX0RRbVpwbnE3ODBLMDVoekNEZGlwLTNlMFh1a1k4SGJB?oc=5",
-      "status": "New",
-      "posted": "2026-11-25",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     }
