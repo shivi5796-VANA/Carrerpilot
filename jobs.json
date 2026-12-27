@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-26T03:10:35.146851+00:00",
+  "updated_at": "2026-12-27T03:12:54.174137+00:00",
   "source": "Public RSS job discovery; employer verification required",
   "jobs": [
-    {
-      "role": "Program Manager, Shop Builder",
-      "company": "Xsolla",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 67,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0taFFKTjlsODRqVm9WTUR0eDhrR2tKeXdIZ0NuTDZzaGYtanI5NGNxSzZfRFZmMG16VE1XcmtMNUpjUjBFXzI2dVdROVRJek5WSk9ueHo1QWUweFNFR3FwNnJMYjlsOFpDZU9hUlRHMUF2YXFmeVlsVXN5bw?oc=5",
-      "status": "New",
-      "posted": "2026-12-25",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
     {
       "role": "Customer Success Manager",
       "company": "Houzz",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
       "score": 68,
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TX0Z3bGhYWDlaNVF0ZjFkelcwNjg2OFRjZTBTOHk1OU9scVI0SU1sVVo0d2R0THdpVHl4V3lqMHJEZW1HMnNkYWU5cGZJb3VHdV9vQjVnSVRJZlpyN2RPNU5yUlhrNHRUT1lIenhyaEJSeUpSb1AtNE5n?oc=5",
+      "status": "New",
+      "posted": "2026-12-22",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Manager, Customer Success Engineering",
+      "company": "Sonatype",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91U0IxS2tWOE90UmJpeENQSmV0bm5NODRhYThiNGpVZG1MVk9EZ2hvd2Z5Z2M3TVQ3ejlGYWNudFZDc3JsUkpIUVRWckVyOExVVmUwcl9FNkZHX2tXTWFZWmd2Qk14X0J5NjdDZnlTQlJzWTViaHc?oc=5",
       "status": "New",
       "posted": "2026-12-22",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
@@ -47,17 +47,6 @@
       "source": "Google News public job index"
     },
     {
-      "role": "Customer Success Solution Engineer",
-      "company": "Jobgether",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 60,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZU05aQk11bWdnNnlFX2RpaFdmaWl0MGpwTDQ2clZGS1FrYVdyWlNtRl9ZS2habFlyVFViYXk1RVFrdXV4M0MxSzAzbm5XQ3NkaFR3cHFMdTBubHRzY1gwNXZGU3FRekh0ZGZDa29scXBabjdvckhv?oc=5",
-      "status": "New",
-      "posted": "2026-12-21",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
       "role": "Africa-Wide Recruitment: Africa Health Access Consortium (AHAC) is Hiring a Program Manager and Program Coordinator",
       "company": "See employer listing",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -80,17 +69,6 @@
       "source": "Google News public job index"
     },
     {
-      "role": "Customer Success Manager, APAC",
-      "company": "Jobgether",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 68,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZblJtZ2ZzYnF6TG5sMTVjaG9wNWQtLUlGYTVhT2FLejg5Ump1RWRnbnM3MzdnRUd4Qng5WE5ndjdtaHZaWFNibkx0RTQzdVdNdElnTmszVXQ4aXIyM2szLWppSTJXVlJHUUg0NEszR3h0emZMM0Nn?oc=5",
-      "status": "New",
-      "posted": "2026-12-17",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
       "role": "Security Program Manager",
       "company": "Zoox",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -107,17 +85,6 @@
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
       "score": 67,
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0NmxiN2dCejdfdGlqYmdPMFpBNHJUMllKWEdUc0RkTXlsZzZvWk51NFA3M0pSNmVCclVFRUxXaVpvMklHaDBQMjA1c0JXRVZuX2NSZ052YW1OVzZvbS1rN2lmeHEtOW9nZl9rUmZzOWV2X3pkTjVQYw?oc=5",
-      "status": "New",
-      "posted": "2026-12-15",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Customer Success Specialist",
-      "company": "Jobgether",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 60,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pbGluck5oT1psOHRWRDBSLWxqUGNJV2RmaFowUnh5WGYxWW1iN3E5Vl9ZZUlUNVlkcHpXQkdLTWUzWG1KS2gyYl92a0h6OUxtazlnQWVNSU9RQW5NRTl2UDR0NGhka250cGlUa3VfR0RpMVRXUDdj?oc=5",
       "status": "New",
       "posted": "2026-12-15",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
@@ -162,17 +129,6 @@
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
       "score": 60,
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VemwzNS1TeEJURTZHZTBRYlBQWjlzUVZnMklFYThVWFBvU3huRHNzWXFJalJ1dWNEM0dSQmVhdHRkVkVMTWoybnhVb0doNmJ4dnNRRzQzZ2ZNM3RGZVMyLTlua2V6OVlxenpNekZjLWZ4RU9pLTRHYlRfZWJIdw?oc=5",
-      "status": "New",
-      "posted": "2026-12-10",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Customer Success Partner I",
-      "company": "Protolabs",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 60,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BMVFtTUNXOTZCWFl4dUlSMHR6QmJDM2VqQUpSYWwzX3RUYzFRNGNoUmo1ajN5YVlBRk82bG9mbkphUHgwbnlkRWVKUS1jbkJMdFd3OFdKVFhxRVMyYngyazVTaG9BRmQ1SWp1QjN5MTFVX2lvX1g4TjUwc3RLODg?oc=5",
       "status": "New",
       "posted": "2026-12-10",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
@@ -267,6 +223,17 @@
       "source": "Google News public job index"
     },
     {
+      "role": "Senior Program Manager – Financial Engineering (FinE)",
+      "company": "Spotify",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Zlc4aHNIdHYydE1CV25QdW5rdXBtVmUtVXFsZWZXQldPeGZBLU1Yd2NVZ3c0Tl9lM2MtczhZcUVxUDdpSlc4R3hDbHhlTkx4S0FwSDVURGxpbEhQb3FvMl8wUHZOb1NmSzhpOTI4ODBPcEpjcTk2aDk5Qjg?oc=5",
+      "status": "New",
+      "posted": "2026-12-01",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
       "role": "Assistant Program Manager – Fulfilment & Experience (Strategic Initiatives) ( Kirana Club)",
       "company": "Meesho",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -274,6 +241,17 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1BhOEs0eDBaYi1HT1dhU3lGYjBlUWYxQnNBd0p4S1VBTUhtdjNsRjN2aVhWRk45TmdUVmFKMGFrU0FhQ1B3dUdwTkM0TENIZVRmUEc2b2h1UkVIdTl3cV9jV0N4YldEelFYWU1IOWhNa2NOSHFiNVBBYmlrWTNITmtkOGJhRG9nMnBBVXNUWUNEU0RMZjFBb1VQQ3R3SU4zWkJoTml3?oc=5",
       "status": "New",
       "posted": "2026-11-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Enterprise Customer Success Manager - Canada & LatAm",
+      "company": "Traild",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY2dsYTc2X1Bjdzl0OTJNNVM3SGtEbGR5UzZ1TkxWaXdIaC04b0J5M3hIWXVnRTJ2ZVBuSnU5MHY1WDV4NTdQRmdNaGtkYlhITGwtMUtOOU5IOTJVT3hhcjFpTlFSdHVrNjlHU1RyTWgyRTZIajh4WHlzRXBmeUJEVVg4d2MxZw?oc=5",
+      "status": "New",
+      "posted": "2026-11-27",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
