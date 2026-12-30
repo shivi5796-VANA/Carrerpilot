@@ -1,13 +1,79 @@
 {
-  "updated_at": "2026-12-29T09:48:41.010607+00:00",
+  "updated_at": "2026-12-30T09:39:58.403908+00:00",
   "source": "Public RSS job discovery; employer verification required",
   "jobs": [
+    {
+      "role": "Enterprise Customer Success Manager",
+      "company": "Proof",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TLWpkOFFJakh3MXB1LW5feFdDemU2ZlRLa3h4bjRUZVppa0dRMmd0Y0oxendHQzBKdjdlQjBIQjFuLWZJZzhQbXNwYkhoOXRBTk00SGs0NzJ4dXpqdlZnS3NuWDNZRnRqUXM1SnNBQURDdUlobTBBNTdn?oc=5",
+      "status": "New",
+      "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Customer Success Manager",
+      "company": "ANYbotics",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEanNubzlOMU9CbmktT2Rka0szeFVJQ3BUTU1YZGZPV2h2WXJnQnE0TjNBYVpUUEJhYUZGeFRER1Bkc1RVcW5zUDZPMWV4U1ZxUE5kUm5vUy1tTTducjNWMGRIMTZXaEE4dkJnam1DVWFORTQzbHBaYkVseEp5VUk?oc=5",
+      "status": "New",
+      "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Customer Success Manager, Global Strategic Brands",
+      "company": "Canary Technologies Corp",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFdfb2hSWWJSQ3pvakNJRzREMlV6akp1bjdablhiSkx4d0hFWWxZekFJTWVyUDhqTjVOM3p5ZWgwN3VOemlqaUs5b2llcGxaNC1ZNWVodkVzcWtveGJ6VkkyajZtWWZLaUVndnVYbFAtZHZ5Zm9wcGh1MFFUS1dqclVZeEJESDN6UElZ?oc=5",
+      "status": "New",
+      "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
     {
       "role": "Senior Technical Program Manager, Manufacturing Integration",
       "company": "Zoox",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
       "score": 67,
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHZ1V2eVczOEhqWDdNTlc5eHFrbDBZM0k4VG5WTkkyX041VEZ5dlJoc1duZDdaQ2hPUWZmNG4yVTRuaFdPMHRhQ2tQb0RJWE5KZWQxVl9OemxVVUdlci1TR0Qyc2J4YXY4dGUzVDh5VWVpV1VOMGZsdw?oc=5",
+      "status": "New",
+      "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Program Manager",
+      "company": "Belvedere Trading",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNVJGWHE1X2JEUEgtXzNHV08tRDFONVhLM0Q4VlJjeERoRXpfWldkS2RGc0ZfTGhHVVF5ZnU5bmZoTWhTc2hnUkdfaVlpRWIzWHRQbXc4UklVcU9PUGd1bUR3RWQ1YnJtRFdnM09vOFVKdEdjU2JjNFRXOEI0VTNLblUzYll0ZU1scFI4bDBfM3A2YVUxeS1jdmpZbUtYOXBpUHBYSVNHTlFPSzhQZXh1V1FUT0ZGM0VoVFRYTWpDX3RkM0RVRm02TFJBRjFWZjdJYlNKNUxKNVkxZ3hYdWw4cmNHX3c2OXNWTlhTMkgyd2xJVkRzVGxYXzUxUjNYR2d1UGFuckxfOURNYWdxOWdnNUpB?oc=5",
+      "status": "New",
+      "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Sr Technical Program Manager",
+      "company": "Aledade PBC",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LNU9iWXIwQmpGZmNaOEZLVlZfcDVnNVNCbXhfOERQZjlfakRwbUlLbFRpdWFfTE1EbWpwYWFjeno2RDlYWmthb01TajNJTXhxTHM5dHZlWVNNMTNjM3dDTW56NHJMUklWX1ItUWxEdVhnalFnTjNYLUZqTk0?oc=5",
+      "status": "New",
+      "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Technical Program Manager",
+      "company": "Computer World Services",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13OFVhOS13blBxTGJaSTNDVkJzTDhMV241b2ZyZGg1b0EyUlAwRkZoTUw0WFg2ZTlsTXZ5TGJTdHBtc04zZzVESGNxUjB3SUZiRl9SZ3VGdERzSEE1a1pCRmhHVkZhcTRSQ3lOWFJ6eDhLT0JrSzliNw?oc=5",
       "status": "New",
       "posted": "2026-12-29",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
@@ -21,6 +87,28 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yQ0t5RnVFQkRFQWpLNC1GOXY5M19sdnFjQzQtNUl3aU5yclh3Z1VMY0FURFFlS05sSXdYd1JGY2swU0hvNjJPVldza0pqWl9QQXdvcEJ3MU5FQUdlVXZBMlZuMlpiM3M0ZHZmdmg2ZHFDUQ?oc=5",
       "status": "New",
       "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Higher Education Customer Success Specialist - APAC",
+      "company": "Edpuzzle",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01bUVOYnlRZDZ1TmZ2ZUdjcEx6cDMyUDdWVnptTkdEUUt3VnBOdll0UVVVODVRcnlCSmpfTEZaSkVzR1g3TmdENUV2TUxhVEx1M081ellQbFY2dmVwdklJQ0hSdGdlS240ZEhHQVZqdkFRaEdhNVRYV0VseGYzUQ?oc=5",
+      "status": "New",
+      "posted": "2026-12-29",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Customer Success Manager, Enterprise",
+      "company": "HHAeXchange",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGFHR3BIVkdrUlJCU2d6bG9TcWwyLVh3dldfaUx0YnlfSjk1dWNnS3JwVDNXZVpLSkJCRDgzdFBrdF85ejdHVGxiQWdlaU9vaE5DOU1HOVJZbE1acURwNGkwWWVRY1BGcDFsYzFyc1NZdUVLbmtLYTh2TTJPTkhmbjFn?oc=5",
+      "status": "New",
+      "posted": "2026-12-28",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
@@ -58,6 +146,17 @@
       "source": "Google News public job index"
     },
     {
+      "role": "Customer Success Manager",
+      "company": "Houzz",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 68,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TX0Z3bGhYWDlaNVF0ZjFkelcwNjg2OFRjZTBTOHk1OU9scVI0SU1sVVo0d2R0THdpVHl4V3lqMHJEZW1HMnNkYWU5cGZJb3VHdV9vQjVnSVRJZlpyN2RPNU5yUlhrNHRUT1lIenhyaEJSeUpSb1AtNE5n?oc=5",
+      "status": "New",
+      "posted": "2026-12-22",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
       "role": "Manager, Customer Success Engineering",
       "company": "Sonatype",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -65,28 +164,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91U0IxS2tWOE90UmJpeENQSmV0bm5NODRhYThiNGpVZG1MVk9EZ2hvd2Z5Z2M3TVQ3ejlGYWNudFZDc3JsUkpIUVRWckVyOExVVmUwcl9FNkZHX2tXTWFZWmd2Qk14X0J5NjdDZnlTQlJzWTViaHc?oc=5",
       "status": "New",
       "posted": "2026-12-22",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Customer Success Manager — Agent Partners",
-      "company": "Jobgether",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 68,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3TmhjVGlOTGhPREtudlZJMzNpNkhlVEY2RV9XOHhJckU3a05fQUtOVGcxaVFBV2hvTEZtRzQtRzRETmJYaUJlRkJHbGxWSGRGTHJ1QnY3QlR5V0MwRmRUdi0weUxfMzlEVUFkUXc3SEJDNFg2VDlz?oc=5",
-      "status": "New",
-      "posted": "2026-12-21",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Senior Technical Program Manager - Data Center Cybersecurity & Commissioning",
-      "company": "Jobgether",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 67,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCWjFlU2dENHA0QWF3a0o4MlBybGhCRl9KTC00amtmUlJmVDd5cXNJQ2lxc3JsaUJHN1JnOXN3QWxRVFF1dm1VcDhTcHRvU1ktS1c3VXZXZkw2akppbVQtblhpaURQZ1NKQWVvdU12VkR0ZE4xbm00?oc=5",
-      "status": "New",
-      "posted": "2026-12-21",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
@@ -102,13 +179,13 @@
       "source": "Google News public job index"
     },
     {
-      "role": "Senior/Staff Software-Hardware Integration Technical Program Manager - Autonomy",
-      "company": "Zoox",
+      "role": "Customer Success Associate - 1119",
+      "company": "Lightcast",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 67,
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0NmxiN2dCejdfdGlqYmdPMFpBNHJUMllKWEdUc0RkTXlsZzZvWk51NFA3M0pSNmVCclVFRUxXaVpvMklHaDBQMjA1c0JXRVZuX2NSZ052YW1OVzZvbS1rN2lmeHEtOW9nZl9rUmZzOWV2X3pkTjVQYw?oc=5",
+      "score": 60,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOW80M1FLRm44VVVTOHZrc2tzMzdhc3EwNzltMVZFb3p3ZjVzN0haYnBscFM3REtfWDhpT3E3cEo1ZGdSUnV1MUE4YnVBM2JvTHJuZzdtWTNuQ1ZHaWd6V0pidWJOblNDa0xrdjM3NjB5V0o3NXF1cGs0a2thNmJSTA?oc=5",
       "status": "New",
-      "posted": "2026-12-15",
+      "posted": "2026-12-12",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
@@ -131,6 +208,17 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44czEycVdPRFdXQ2pJRnItQWt2N3Y5Y0pvT05oVEJaVVFuZ3FOVXhpd25uZEVIUVVQenRCOFRISHk1amowTVg4QmJUNVN2SEpNNS1BUTJfRXlqal9Oa0RwSEhHSGFhRDIxc2xFeTc4bERZWWNpc2d4SG45WQ?oc=5",
       "status": "New",
       "posted": "2026-12-11",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Program Manager, Enterprise Systems",
+      "company": "Allegiant",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHJPMklFY250T0o0NV91bjVHYzdCamxTUWVGRFF0U2FkRjZYdFR6c21VZDJVWndDQmozZl9Ba0Y5dmwtUVlLdUJERW12NWMyTTZfeEQ0dnBNcEE2cDhCdklaZ0FnZVFESE1kY1J4XzRUZG9HeVYtcktLZU9TcnlTSTlKUQ?oc=5",
+      "status": "New",
+      "posted": "2026-12-10",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
@@ -175,39 +263,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1STUNtaHpYY3hKOXprUnVYSGdsTlo1NHBCenYyZllKejhscHFrXzJQT0VOYUlwUnhKdzgyaWgydGhhSTctZlE3Z2dLNjdUVWFXaHBqUFBiQlJhUzAyYzNmM2RzR05JbTJIc2pwRkhlSzRoaGNiMWV4eg?oc=5",
       "status": "New",
       "posted": "2026-12-04",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Customer Success Manager (Remote - Mexico City)",
-      "company": "Loadsmart",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 78,
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVks3VF80bVgzSVJ2OV9JT3BKQjVqWGczODNOVXYya0gzR0RlU2cxVklXX1MtSGdNS0R4dmlSZWRJVUtzU0hKa25JNFZOV2JpZUs2ck40cWJXZmFIMC1CMUdsZlliQXFYaFBCeUtRdEVKVW9SNGdzUDQ1Y3EzU1pJT2xhV0Q3RmpGMEtCMUZ5al9zNExTWTlONWdGOFpZQ0VmWldGTWlXdlJhbHRMLTNlalJ1VkpBYmVjOTZzLUk5aUhkcmp2eG5VbTZ3MzJVU2x4SmFva0JnMF9OOER5cVdmWXU1Q2c2MjRwUlV2V3duNnlIem1XckE?oc=5",
-      "status": "New",
-      "posted": "2026-12-02",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Program Manager, Strategy & Operations (Remote)",
-      "company": "Aledade PBC",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 77,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQX1c1QWF3eDVuWDZvWUxub2U5TER4cVJYbUVRVTFETjBkQlp6SHlMU1N1ZFBPZjF4Y3pDa0FtNjNDZC1OcmZQOW5oUGx3dld0OGYzQ2phSDRtYVFucmdIU1ljT3RRUFhtUlZnMkpyay0xcnI5eHVNNGwwU0Q?oc=5",
-      "status": "New",
-      "posted": "2026-12-02",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Hardware Program Manager",
-      "company": "Canary Technologies Corp",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 67,
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDhKV045VFlOalpRTnZQcjNCbGhlTUpnbGhmUjgzelRKQXN2eVlkWWI4NDVjMnItMS1Qcm95OFVnWXljNzFtS1ljbzFHT1VrUmlPRTNldnd4X25tTkQ4Y0lUSjh6R1ZEc09YM1lXMVNnOXBVNjJnOGRmQ3RjUkRPU2IxYXhXcDZwLWZZ?oc=5",
-      "status": "New",
-      "posted": "2026-12-02",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
