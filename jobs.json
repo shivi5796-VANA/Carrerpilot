@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:40:43.428058+00:00",
+  "updated_at": "2027-01-01T09:58:27.350303+00:00",
   "source": "Public RSS job discovery; employer verification required",
   "jobs": [
     {
@@ -91,17 +91,6 @@
       "source": "Google News public job index"
     },
     {
-      "role": "Program Manager",
-      "company": "Belvedere Trading",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 67,
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNVJGWHE1X2JEUEgtXzNHV08tRDFONVhLM0Q4VlJjeERoRXpfWldkS2RGc0ZfTGhHVVF5ZnU5bmZoTWhTc2hnUkdfaVlpRWIzWHRQbXc4UklVcU9PUGd1bUR3RWQ1YnJtRFdnM09vOFVKdEdjU2JjNFRXOEI0VTNLblUzYll0ZU1scFI4bDBfM3A2YVUxeS1jdmpZbUtYOXBpUHBYSVNHTlFPSzhQZXh1V1FUT0ZGM0VoVFRYTWpDX3RkM0RVRm02TFJBRjFWZjdJYlNKNUxKNVkxZ3hYdWw4cmNHX3c2OXNWTlhTMkgyd2xJVkRzVGxYXzUxUjNYR2d1UGFuckxfOURNYWdxOWdnNUpB?oc=5",
-      "status": "New",
-      "posted": "2026-12-29",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
       "role": "Associate- Customer Success",
       "company": "Dozee",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -146,6 +135,17 @@
       "source": "Google News public job index"
     },
     {
+      "role": "Sustainability Program Manager",
+      "company": "Zoox",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iUV9yNWdXVlZtWVJ2aC0wMC1wMjdzYmZiYkFuWjM2R1Z2N29QR2h3VkxJMGxWd0dfVW1uOThtbXBwb0JsaWNNcWhrN204Q0NucGVvTm5iQzlVak5xQ2RxTWhqQXliQmhwMFhTY2k5eEFQSWgzaFgzbQ?oc=5",
+      "status": "New",
+      "posted": "2026-12-17",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
       "role": "Security Program Manager",
       "company": "Zoox",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -164,6 +164,17 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNjYwamIxNG8wYU92ZTJQX0Rfc0lsaEVBRmp5V1dNeTZKNDE4b2gxRGVkSm5WZHYxUGJzaExINV9XTHVaZmZ3SjdzSWdqeE1ZRXd1RnVLWUhCTXo3VDBha2EzSEZTNVRhSnlGd2laN2UwNkVJMWZVMHZzRnR6X3F2V0x2SFJvZw?oc=5",
       "status": "New",
       "posted": "2026-12-16",
+      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
+      "source": "Google News public job index"
+    },
+    {
+      "role": "Senior Program Manager - US Defense and Federal Group",
+      "company": "Parallel Wireless",
+      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
+      "score": 67,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeHJuRng3UHNPZ1JwbUd5dGNWRWNrQUVkcE4ydUtsczVGZ3FHWFVHNWdtLXNoUFN5WHpTblh3TW9TTTFqUWozNHlBUDF1VGZwM1JDS0JJbnJfOEhaZjdnWGEyMFB1dVVRaXg1T0VZYnhvMlZ3akZjQVhqakY2cVBOR1A3Z2tQNGJU?oc=5",
+      "status": "New",
+      "posted": "2026-12-15",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     },
@@ -249,7 +260,7 @@
       "company": "See employer listing",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
       "score": 60,
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LVWtwZUlkLVBuVnJVbldDb2QxWFNicFFsaXdpdFVMRmRfTDA1SGVlRndHS1BiNmhmamM2d2t2dFVkQ2pmdU1PWGJMQlhwaHVUd0xoS0ttTFhjY3M1UTdWMzh4M1RMbHQyNkE0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmNFk2RDRlTmxNWUJtWExmek9vbFlEU0lBVldEZlU3bzBRb0x2eDFJN1FSU3cyaTNPem9DNlJ0UWg3QmI1MDN2Rm9EU2xoWktXaXVXLVQ1YmRSaWFOME1jdTVZUWRXVlZwUXJj?oc=5",
       "status": "New",
       "posted": "2026-12-05",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
@@ -267,17 +278,6 @@
       "source": "Google News public job index"
     },
     {
-      "role": "Program Manager, Strategy & Operations (Remote)",
-      "company": "Aledade PBC",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 77,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQX1c1QWF3eDVuWDZvWUxub2U5TER4cVJYbUVRVTFETjBkQlp6SHlMU1N1ZFBPZjF4Y3pDa0FtNjNDZC1OcmZQOW5oUGx3dld0OGYzQ2phSDRtYVFucmdIU1ljT3RRUFhtUlZnMkpyay0xcnI5eHVNNGwwU0Q?oc=5",
-      "status": "New",
-      "posted": "2026-12-02",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
       "role": "Associate- Customer Success",
       "company": "Dozee",
       "location": "India / Gurugram / Delhi NCR / Remote (verify)",
@@ -285,28 +285,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBacEN4WDRyV3o0bEFucjRrRDRkVDN3U00xUWlBcGtEeldKYV9Qc3RyLW81cklpSmNISWo1SkJ6blB0TVYweS02S1VGUC11SkJISU9fWmdvOVV0b2gzUzQ5Z1JHOEVrekNvMnc4QUFaeEoyZw?oc=5",
       "status": "New",
       "posted": "2026-12-02",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Customer Success Manager (Remote - Brazil)",
-      "company": "Loadsmart",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 33,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IU2lKczFCNlR0SEMyeVhiRXJBdkpzVHZaSnRYODBQb181aFpRcUJKMndqNkc3SzlnaGhTTWhkTGVZN1lwcklEU3haUVRqcUFEQTVjMUl5QkdTUFk0aE9JLW15M2lQVWlZQmtPVzRweGFtcW1FUHFJMnNOZjA3VEk?oc=5",
-      "status": "New",
-      "posted": "2026-12-02",
-      "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-      "source": "Google News public job index"
-    },
-    {
-      "role": "Senior Program Manager – Financial Engineering (FinE)",
-      "company": "Spotify",
-      "location": "India / Gurugram / Delhi NCR / Remote (verify)",
-      "score": 67,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Zlc4aHNIdHYydE1CV25QdW5rdXBtVmUtVXFsZWZXQldPeGZBLU1Yd2NVZ3c0Tl9lM2MtczhZcUVxUDdpSlc4R3hDbHhlTkx4S0FwSDVURGxpbEhQb3FvMl8wUHZOb1NmSzhpOTI4ODBPcEpjcTk2aDk5Qjg?oc=5",
-      "status": "New",
-      "posted": "2026-12-01",
       "notes": "Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
       "source": "Google News public job index"
     }
