@@ -1,57 +1,6 @@
 {
-  "updated_at": "2027-01-02T07:30:45.152840+00:00",
+  "updated_at": "2027-01-02T07:43:07.764553+00:00",
   "source": "Employer job boards (Greenhouse, Lever, Ashby)",
-  "failed_boards": [
-    "ushur"
-  ],
-  "jobs": [
-    {
-      "id": "https://jobs.lever.co/Sprinto/640fd9e7-76d3-463a-9c0c-7f31fc3a4c6f",
-      "role": "Customer Success Manager",
-      "company": "Sprinto",
-      "location": "Remote (India)",
-      "score": 95,
-      "url": "https://jobs.lever.co/Sprinto/640fd9e7-76d3-463a-9c0c-7f31fc3a4c6f",
-      "status": "New",
-      "posted": "2026-04-20",
-      "notes": "Older than 30 days, confirm it is still active.",
-      "source": "Employer job board (lever)"
-    },
-    {
-      "id": "https://jobs.lever.co/paytm/6693ab3d-ac11-4251-83fd-3ecf286a4ba8",
-      "role": "Program Manager - Global Expansion",
-      "company": "Paytm",
-      "location": "Noida, Uttar Pradesh",
-      "score": 88,
-      "url": "https://jobs.lever.co/paytm/6693ab3d-ac11-4251-83fd-3ecf286a4ba8",
-      "status": "New",
-      "posted": "2026-10-20",
-      "notes": "Older than 30 days, confirm it is still active.",
-      "source": "Employer job board (lever)"
-    },
-    {
-      "id": "https://jobs.lever.co/paytm/7b89d34b-9a61-43e2-b336-1d33941f3dd9",
-      "role": "Business Operations - Telco",
-      "company": "Paytm",
-      "location": "Noida, Uttar Pradesh",
-      "score": 88,
-      "url": "https://jobs.lever.co/paytm/7b89d34b-9a61-43e2-b336-1d33941f3dd9",
-      "status": "New",
-      "posted": "2026-06-26",
-      "notes": "Older than 30 days, confirm it is still active.",
-      "source": "Employer job board (lever)"
-    },
-    {
-      "id": "https://jobs.lever.co/paytm/8fa6cee3-4f15-488d-b9b4-d39c60b69b09",
-      "role": "PPSL - Growth Management – Acquisition & Retention (Offline Payments)",
-      "company": "Paytm",
-      "location": "Noida, Uttar Pradesh",
-      "score": 80,
-      "url": "https://jobs.lever.co/paytm/8fa6cee3-4f15-488d-b9b4-d39c60b69b09",
-      "status": "New",
-      "posted": "2026-11-20",
-      "notes": "Older than 30 days, confirm it is still active.",
-      "source": "Employer job board (lever)"
-    }
-  ]
+  "failed_boards": [],
+  "jobs": []
 }
