@@ -1,4 +1,4 @@
-const CACHE='careerpilot-v4';
+const CACHE='careerpilot-v5';
 const FILES=['./','./index.html','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES);await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(key=>key.startsWith('careerpilot-')&&key!==CACHE).map(key=>caches.delete(key)));await self.clients.claim()})()));
