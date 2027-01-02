@@ -1,77 +1,103 @@
-import json, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+"""CareerPilot job feed. Uses free public Greenhouse, Lever and Ashby job boards (no key, no payment)."""
+import json, re, urllib.request
 from datetime import datetime, timezone, timedelta
-from email.utils import parsedate_to_datetime
 
-QUERIES = [
-    '"customer success manager" Gurugram OR Gurgaon OR Delhi OR India remote jobs',
-    '"customer experience manager" India Gurugram jobs',
-    '"program manager" OR "program operations" Gurugram OR Delhi OR India remote jobs',
-    '"business operations manager" OR "AI operations" India jobs',
-    '"implementation manager" OR "delivery manager" India remote jobs',
-    '"customer success operations" India jobs',
-    'site:jobs.lever.co India "customer success" OR "program manager"',
-    'site:boards.greenhouse.io India "customer success" OR "program manager"',
-]
-TERMS = ("customer success","customer experience","program manager","program operations",
-         "business operations","ai operations","implementation manager",
-         "customer operations","delivery manager","customer success operations")
-NEGATIVE = ("internship","intern -","field sales","telecaller","commission only","remote - brazil","remote - usa","remote - united states")
-def clean(s):
-    return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
-def score(title, desc):
-    t=(title+" "+desc).lower()
-    value=35
-    for words, points in [
-        (("customer success","customer experience","customer operations"),25),
-        (("program manager","program operations","business operations"),24),
-        (("implementation","delivery manager","ai operations"),18),
-        (("gurugram","gurgaon","delhi","india","remote"),10),
-        (("senior","lead","manager","head"),8),
-    ]:
-        if any(w in t for w in words): value+=points
-    if any(w in t for w in NEGATIVE): value-=45
-    return max(0,min(95,value))
-found={}
-cutoff=datetime.now(timezone.utc)-timedelta(days=30)
-for query in QUERIES:
-    rss="https://news.google.com/rss/search?q="+urllib.parse.quote(query)+"&hl=en-IN&gl=IN&ceid=IN:en"
-    request=urllib.request.Request(rss,headers={"User-Agent":"Mozilla/5.0 CareerPilot/1.0"})
+# Add a company by using the name that appears in its job board address.
+BOARDS = {
+    "lever": ["Sprinto", "netomi", "hevodata", "firemon", "jumpcloud", "paytm"],
+    "greenhouse": ["ushur"],
+    "ashby": [],
+}
+TITLES = ("customer success", "customer experience", "customer onboarding", "customer lifecycle",
+          "retention", "business operations", "strategy & operations", "strategy and operations",
+          "operations lead", "operations manager", "program manager", "program operations",
+          "delivery manager", "implementation manager", "service excellence", "process improvement")
+EXCLUDE = (r"engineer", r"developer", r"scientist", r"intern(ship)?\b", r"technical program", r"architect", r"sdr\b")
+PLACES = (("gurugram", 20), ("gurgaon", 20), ("delhi", 18), ("noida", 18), ("pune", 14))
+OUT = "jobs.json"
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "CareerPilot/2.0"})
+    return json.load(urllib.request.urlopen(req, timeout=25))
+
+def iso(value):
+    if isinstance(value, (int, float)):
+        return datetime.fromtimestamp(value / 1000, timezone.utc).date().isoformat()
+    return (value or "")[:10]
+
+def fetch(kind, name):
+    """Yield (title, location, url, date, is_remote)."""
+    if kind == "lever":
+        for j in get(f"https://api.lever.co/v0/postings/{name}?mode=json"):
+            c = j.get("categories") or {}
+            places = " / ".join(c.get("allLocations") or [c.get("location") or ""])
+            yield j["text"], places, j["hostedUrl"], iso(j.get("createdAt")), j.get("workplaceType") == "remote"
+    elif kind == "greenhouse":
+        for j in get(f"https://boards-api.greenhouse.io/v1/boards/{name}/jobs")["jobs"]:
+            place = (j.get("location") or {}).get("name", "")
+            yield j["title"], place, j["absolute_url"], iso(j.get("first_published") or j.get("updated_at")), "remote" in place.lower()
+    else:
+        for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{name}")["jobs"]:
+            yield j["title"], j.get("location", ""), j["jobUrl"], iso(j.get("publishedAt")), bool(j.get("isRemote"))
+
+def place_points(location, remote):
+    low = location.lower()
+    for word, points in PLACES:
+        if word in low:
+            return points
+    # Remote counts only when the posting itself names India.
+    if "india" in low and (remote or "remote" in low):
+        return 18
+    return None
+
+def score(title, location, remote):
+    t = title.lower()
+    if any(re.search(r"\b" + w, t) for w in EXCLUDE):
+        return None
+    if not any(w in t for w in TITLES):
+        return None
+    place = place_points(location, remote)
+    if place is None:
+        return None
+    value = 50 + place
+    value += 20 if ("customer success" in t or "customer experience" in t or "operations" in t) else 12
+    if re.search(r"\b(senior|sr|lead|manager)\b", t):
+        value += 8
+    if re.search(r"\b(director|vp|head|principal|associate|executive)\b", t):
+        value -= 20
+    return max(0, min(95, value))
+
+def main():
     try:
-        root=ET.fromstring(urllib.request.urlopen(request,timeout=25).read())
-        for node in root.findall(".//item"):
-            title=clean(node.findtext("title"))
-            if title.rsplit(" - ",1)[-1].lower() in ("lever","greenhouse","global south opportunities","shopify"):
-                title=title.rsplit(" - ",1)[0]
-            link=(node.findtext("link") or "").strip()
-            description=clean(node.findtext("description"))
-            if not title or not link: continue
-            text=(title+" "+description).lower()
-            if not any(term in text for term in TERMS): continue
-            pub=node.findtext("pubDate") or ""
+        with open(OUT, encoding="utf-8") as f:
+            old = {j["url"]: j for j in json.load(f).get("jobs", [])}
+    except (OSError, ValueError):
+        old = {}
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=30)).date().isoformat()
+    found, failed = {}, []
+    for kind, names in BOARDS.items():
+        for name in names:
             try:
-                dt=parsedate_to_datetime(pub)
-                if dt.tzinfo is None: dt=dt.replace(tzinfo=timezone.utc)
-                if dt < cutoff: continue
-                posted=dt.date().isoformat()
-            except Exception:
-                posted=""
-            parts=title.split(" - ",1)
-            company=parts[0] if len(parts)>1 else "See employer listing"
-            role=parts[1] if len(parts)>1 else title
-            found[link]={
-                "role":role,"company":company,
-                "location":"India / Gurugram / Delhi NCR / Remote (verify)",
-                "score":score(title,description),"url":link,"status":"New",
-                "posted":posted,
-                "notes":"Public search lead. Verify job title, location, eligibility and live status on the employer's careers page.",
-                "source":"Google News public job index"
-            }
-    except Exception as exc:
-        print("RSS query failed:",query,repr(exc))
-jobs=sorted(found.values(),key=lambda x:(x.get("posted",""),x["score"]),reverse=True)[:150]
-payload={"updated_at":datetime.now(timezone.utc).isoformat(),
-         "source":"Public RSS job discovery; employer verification required",
-         "jobs":jobs}
-with open("jobs.json","w",encoding="utf-8") as f:
-    json.dump(payload,f,ensure_ascii=False,indent=2)
-print("Wrote",len(jobs),"unique job leads")
+                for title, location, url, posted, remote in fetch(kind, name):
+                    value = score(title, location, remote)
+                    if value is None:
+                        continue
+                    found[url] = {"id": url, "role": title, "company": name.title(), "location": location,
+                                  "score": value, "url": url, "status": "New", "posted": posted,
+                                  "notes": "Older than 30 days, confirm it is still active." if posted < cutoff else "Open on the employer's job board at last refresh. Check experience requirement.",
+                                  "source": f"Employer job board ({kind})"}
+            except Exception as exc:
+                failed.append(name)
+                print("Board failed:", name, repr(exc))
+    if not found and old:
+        print("Nothing fetched; keeping the existing feed.")
+        return
+    jobs = sorted(found.values(), key=lambda j: (j["score"], j["posted"]), reverse=True)[:100]
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump({"updated_at": datetime.now(timezone.utc).isoformat(),
+                   "source": "Employer job boards (Greenhouse, Lever, Ashby)",
+                   "failed_boards": failed, "jobs": jobs}, f, ensure_ascii=False, indent=2)
+    print("Wrote", len(jobs), "jobs; failed boards:", failed)
+
+if __name__ == "__main__":
+    main()
